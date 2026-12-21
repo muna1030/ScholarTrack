@@ -20,3 +20,7 @@ Create a MySQL database named `scholartrack_db`, then configure the connection i
 4. Run `com.scholartrack.main.Main`.
 
 The project also includes small connection and login utility classes under `com.scholartrack.main`.
+
+## Author
+
+Created by Muna ([@muna1030](https://github.com/muna1030)).

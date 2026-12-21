@@ -1,0 +1,8 @@
+﻿# Compiled Java output
+bin/
+build/
+out/
+
+# Local configuration and editor files
+*.local
+*.log

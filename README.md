@@ -14,13 +14,13 @@ ScholarTrack is a Java console application for students to discover scholarships
 
 ## Database setup
 
-Create a MySQL database named `scholartrack_db`, then configure the connection in `src/com/scholartrack/database/DBConnection.java` for your local MySQL username and password. Database table definitions are not included in this repository yet.
+Run `database/schema.sql` in MySQL to create the `scholartrack_db` database and the tables used by the application. Then configure the connection in `src/com/scholartrack/database/DBConnection.java` with your local MySQL username and password. The schema creates tables only; it does not add sample scholarships or an admin account.
 
 ## Run in Eclipse
 
 1. Import this folder as an existing Eclipse project.
 2. Add MySQL Connector/J to the project build path.
-3. Start MySQL and create/configure the database.
+3. Start MySQL and run `database/schema.sql`.
 4. Run `com.scholartrack.main.Main`.
 
 The project also includes small connection and login utility classes under `com.scholartrack.main`.
@@ -28,6 +28,8 @@ The project also includes small connection and login utility classes under `com.
 ## Author
 
 Created by Most Mahbuba Jannat Muna ([@muna1030](https://github.com/muna1030)).
+
+
 
 
 

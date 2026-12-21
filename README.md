@@ -1,6 +1,10 @@
 ﻿# ScholarTrack
 
-ScholarTrack is a Java console application for students to discover scholarships, check eligibility, and manage applications. It uses MySQL for persistence.`r`n`r`n## Demo`r`n`r`n[Watch or download the demo video](assets/ScholarTrack-demo.mp4).
+ScholarTrack is a Java console application for students to discover scholarships, check eligibility, and manage applications. It uses MySQL for persistence.
+
+## Demo
+
+[Watch or download the demo video](assets/ScholarTrack-demo.mp4).
 
 ## Requirements
 
@@ -24,6 +28,7 @@ The project also includes small connection and login utility classes under `com.
 ## Author
 
 Created by Most Mahbuba Jannat Muna ([@muna1030](https://github.com/muna1030)).
+
 
 
 
